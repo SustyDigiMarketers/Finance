@@ -1,0 +1,6 @@
+{
+  "name": "CA & Corporate Compliance Platform",
+  "description": "An interactive, feature-rich portal for Chartered Accountants and tax firms. Features lead generation, live tax calculators, appointment booking, a secure client portal simulation, interactive compliance calendars, and an AI tax assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
